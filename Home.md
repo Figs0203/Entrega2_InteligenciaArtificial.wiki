@@ -89,9 +89,8 @@ El informe incluirá un **EDA** con las siguientes secciones (cada gráfico con 
 - **Feature importance preliminar:**  
   RandomForest simple para guiar la selección de variables.  
 
----
 
-## 🛠️ Librerías a usar
+### 🛠️ Librerías a usar
 
 - `pandas`  
 - `numpy`  
